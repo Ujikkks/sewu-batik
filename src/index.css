@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  --bg-minimal: #07090f;
+  --bg-card: #0e121e;
+  --border-subtle: rgba(212, 175, 55, 0.15);
+  --gold-accent: #d4af37;
+  --gold-light: #f5e4b3;
+}
+
+body {
+  background-color: var(--bg-minimal);
+  color: #e2e8f0;
+  font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  overflow-x: hidden;
+  letter-spacing: -0.01em;
+}
+
+h1, h2, h3, h4, .font-serif-heading {
+  font-family: 'Cinzel', Georgia, serif;
+  letter-spacing: 0.02em;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Minimalist Accents */
+.gold-text-minimal {
+  color: #e5c158;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(180deg, #fff 0%, #e5c158 60%, #b8860b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-btn-minimal {
+  background-color: #d4af37;
+  color: #07090f;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.gold-btn-minimal:hover {
+  background-color: #e5c158;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -6px rgba(212, 175, 55, 0.3);
+}
+
+.card-minimal {
+  background-color: #0d111c;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-minimal:hover {
+  border-color: rgba(212, 175, 55, 0.4);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.5);
+}
+
+.lawang-arch-minimal {
+  border-radius: 120px 120px 0 0;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #07090f;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a3348;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
